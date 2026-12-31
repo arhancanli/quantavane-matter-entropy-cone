@@ -1,6 +1,6 @@
 # With matter, strong subadditivity is the only linear law for five holographic conditional mutual informations
 
-**Arhan Canli** (Quantavane). Preprint, version 1.1, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.2, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 For five boundary regions A, B, C, D, E write
@@ -23,7 +23,7 @@ The theory is Einstein gravity in D ≥ 4 dimensions with a negative cosmologica
 *Why.* A field sits near the top of its potential and rolls down. Its rate of change along light rays grows faster than linearly with the distance from the starting point. For thin lenses in a fixed state this change is linear, and then the triangle inequality gives the curved bound. Close to the top it is not, and √x_E > √x₁ + √x₂ while x₃ and y vanish. This is an effect of small amplitudes: if the field rolls past the minimum, the bound can hold again.
 
 ## What it does not say
-- The bound is **open for the vacuum and for pure gravity**. Nothing here is evidence against it there. But a proof cannot use the null energy condition alone; it has to use the vacuum equations.
+- The bound is **open for the vacuum state**, in every dimension D ≥ 4, and for gravity without matter in D = 4 and 5. In D ≥ 6 gravity without matter violates it too, by [a companion paper](https://github.com/arhancanli/quantavane-pure-gravity-entropy-cone). So a proof for the vacuum cannot use the null energy condition alone, and for D ≥ 6 the vacuum equations alone are not enough either.
 - There is no conflict with the theorem on thin lenses in other states of the earlier paper. There the state is fixed and the lenses become thin. Here the state varies over the thickness of the lenses.
 - It is a statement about these five numbers, not about all entropies of five regions. Monogamy of the mutual information holds in these states too. It is about other combinations of the entropies and gives no further linear law for the five numbers.
 - Nothing follows about whether the cone of all holographic entropies is polyhedral.
@@ -55,6 +55,7 @@ It does not test the construction of the solution in Section 4 (the back reactio
     ./run_and_check.sh python3 rolling.py
 
 ## Versions
+- **1.2** (31 December 2026) changes only the sentences on gravity without matter: in D ≥ 6 it violates the bound too, by a companion paper. Theorems, proofs, numbers and the program are unchanged.
 - **1.1** (31 December 2026) corrects the construction of the solution near infinity (Section 4). Version 1.0 said that the initial data fit to the metric at infinity because the perturbation falls off fast enough. That is true at linear order only. Proposition 5 is now stated for other data. With the help of a weak shell of the same scalar field the solution is exactly a Schwarzschild–AdS metric near the boundary. Theorem 1 and Corollary 2 are unchanged.
 - **1.0** (31 December 2026).
 
