@@ -1,6 +1,6 @@
 # With matter, strong subadditivity is the only linear law for five holographic conditional mutual informations
 
-**Arhan Canli** (Quantavane). Preprint, version 1.0, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, version 1.1, 31 December 2026: [`paper/main.pdf`](paper/main.pdf). Not peer reviewed.
 
 ## The question
 For five boundary regions A, B, C, D, E write
@@ -48,11 +48,15 @@ The proofs do not use a computer. `programs/rolling.py` (Python 3.9 or newer, nu
 4. packets of finite width, by a Fourier sum and by finite differences;
 5. free waves (potentials that are not concave): a numerical search finds no violation of the curved bound. 24 shapes were tested twice, with two methods, and 260 random shapes once, with one method. This is no proof.
 
-It does not test the back reaction beyond first order, nor the statement on the surfaces.
+It does not test the construction of the solution in Section 4 (the back reaction beyond first order, the behaviour near infinity), nor the statement on the surfaces.
 
     cd programs
     pip install numpy
     ./run_and_check.sh python3 rolling.py
+
+## Versions
+- **1.1** (31 December 2026) corrects the construction of the solution near infinity (Section 4). Version 1.0 said that the initial data fit to the metric at infinity because the perturbation falls off fast enough. That is true at linear order only. Proposition 5 is now stated for other data. With the help of a weak shell of the same scalar field the solution is exactly a Schwarzschild–AdS metric near the boundary. Theorem 1 and Corollary 2 are unchanged.
+- **1.0** (31 December 2026).
 
 ## Status
 Not peer reviewed, and nobody outside the project has checked it. The proofs have not been formalized in a proof assistant. AI tools were used for assistance in all parts of this work: finding and writing the proofs, the programs, the literature search, the internal checks and the text. The author takes responsibility for the content.
